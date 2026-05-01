@@ -1,7 +1,7 @@
 
 import React, { useMemo, useState } from 'react';
 import Modal from './Modal';
-import { NovelProject, SystemLogEntry } from '../types';
+import { NovelProject } from '../types';
 import { formatDuration, formatDurationShort } from '../src/utils/timeUtils';
 import Button from './Button';
 
